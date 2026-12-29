@@ -3,3 +3,10 @@ services:
     container_name: mariadb
     image: mariadb:inception
     build: ./requirements/mariadb
+    restart: on-failure
+    networks:
+      - net_inception
+
+networks:
+  net_inception:
+    driver: bridge
