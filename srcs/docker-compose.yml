@@ -1,0 +1,5 @@
+services:
+  mariadb:
+    container_name: mariadb
+    image: mariadb:inception
+    build: ./requirements/mariadb
